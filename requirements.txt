@@ -1,0 +1,9 @@
+torch
+torchaudio
+transformers
+evaluate
+jiwer
+numpy
+webdataset
+pyctcdecode
+kenlm

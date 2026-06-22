@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local datasets and trained checkpoints are too large for normal GitHub tracking.
+1h/
+test-clean/
+test-other/
+models/
+*.tar
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# Generated decoding and language-model artifacts.
+results/
+lm/train_text.txt
+lm/train_text.arpa
+lm/train_text.bin
